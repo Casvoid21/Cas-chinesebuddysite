@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chinese Speaker Club</title>
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<input type="radio" name="tab" id="home" checked>
+<input type="radio" name="tab" id="profile">
+<input type="radio" name="tab" id="practice">
+<div class="layout">
+    <nav class="sidebar">
+    <h2> Menu</h2>
+        <label for="home">🏠 Home</label>
+        <label for="profile">👤 Profile</label>
+        <label for="practice">🧪 Practice</label>
+    </nav>
+    <div class="main">
+         <header class="header">
+            <h1>Chinese Talk Buddy</h1>
+        <p>Learn Chinese step by step with your personal partner</p>
+        </header>
+        <section class="page home">
+            <article class="card">
+             <h2> Welcome!</h2>
+                <p>欢迎来到中文学习伙伴系统！</p>
+                <p>大家好 ! 我是 陈若溪<br>
+                我创建这个网站是为了帮助你练习中文，同时我也在寻找练习伙伴。<br>
+            下面有关于我的信息。如果你对和我一起练习感兴趣，请创建一个个人资料，然后开始练习吧。</p>
+            <p>Hello,everyone! I'm Chén Ruòxī. I created this to help you practice Chinese and I am also looking for a practice partner.
+Below is some information about me. If you are interested in practicing with me, please create a profile first and then start practicing.</p>
+            </article>
+        <article class="card">
+            <h2>Meet Your Partner</h2>
+             <img src="imgs\nick.jpg" alt="Cas" class="profile-img">
+                <ul>
+            <li>姓名：陈若溪 (Chén Ruòxī)</li>
+            <li>缅甸名字: Shune Lei Ei</li>
+            <li>年龄: 20</li>
+            <li>中文水平：中级</li>
+            <li>母语：Burmese</li>
+            <li>职业：工程系学生</li>
+            <li>WeChat Acc: <a href="https://www.wechat.com">YourRuoXi</a></li>
+        </ul>
+            <p>今天我们一起学习中文吧，不要觉得无聊!</p>
+            </article>
+        </section>
+        <section class="page profile">
+    <article class="card">
+        <h2>👤 Profile</h2>
+        <form>
+          <label>Name</label>
+            <input type="text">
+        <label>Age</label>
+            <input type="age">
+         <label>Email</label>
+            <input type="email">
+         <label>Password</label>
+                <input type="password">
+            <p><b>Gender</b></p>
+            <label><input type="radio" name="gender"> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+            <label><input type="radio" name="gender"> Prefer not to say</label>
+            <p><b>Level</b></p>
+            <select>
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+                <option>Native</option>
+            </select>
+            <p><b>Practice Frequency</b></p>
+<label>
+    <input type="radio" name="frequency" value="daily">
+    Daily
+</label>
+<label>
+    <input type="radio" name="frequency" value="weekly">
+    Weekly
+</label>
+<div style="margin-left:20px; margin-top:10px;">
+    <p><b>Selected Days:</b></p>
+    <label><input type="checkbox"> Monday</label><br>
+    <label><input type="checkbox"> Tuesday</label><br>
+    <label><input type="checkbox"> Wednesday</label><br>
+    <label><input type="checkbox"> Thursday</label><br>
+    <label><input type="checkbox"> Friday</label><br>
+    <label><input type="checkbox"> Saturday</label><br>
+    <label><input type="checkbox"> Sunday</label><br>
+</div>
+            <label style="display:flex; align-items:center; gap:8px; margin-top:10px;">
+                <input type="checkbox" required>
+                I agree to share some of my info with my speaking partner
+            </label>
+         <button type="submit">Save Profile</button>
+        </form>
+    </article>
+</section>
+        <section class="page practice">
+    <input type="radio" name="hsk" id="hsk1" checked>
+    <input type="radio" name="hsk" id="hsk2">
+    <input type="radio" name="hsk" id="hsk3">
+    <input type="radio" name="hsk" id="hsk4">
+    <input type="radio" name="hsk" id="hsk5">
+    <input type="radio" name="hsk" id="hsk6">
+   <article class="card">
+        <h2>Practice Levels</h2>
+        <div class="hsk-menu">
+            <label for="hsk1">HSK 1</label>
+           <label for="hsk2">HSK 2</label>
+         <label for="hsk3">HSK 3</label>
+        <label for="hsk4">HSK 4</label>
+        <label for="hsk5">HSK 5</label>
+        <label for="hsk6">HSK 6</label>
+        </div>
+        <div class="hsk-content hsk1">
+            <h3>HSK 1 Lessons</h3>
+            <p>Basic Vocabs and Tones</p>
+        </div>
+         <div class="hsk-content hsk2">
+            <h3>HSK 2 Lessons</h3>
+            <p>Simple conversations</p>
+        </div>
+         <div class="hsk-content hsk3">
+            <h3>HSK 3 Lessons</h3>
+            <p>More vocabulary and daily situations</p>
+        </div>
+        <div class="hsk-content hsk4">
+            <h3>HSK 4 Lessons</h3>
+            <p>Longer sentences and grammar</p>
+        </div>
+        <div class="hsk-content hsk5">
+            <h3>HSK 5 Lessons</h3>
+            <p>Advanced reading and expression</p>
+        </div>
+        <div class="hsk-content hsk6">
+            <h3>HSK 6 Lessons</h3>
+            <p>Native-level Chinese content</p>
+        </div>
+    </article>
+</section>
+    </div>
+</div>
+</body>
+</html>
